@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Love Letter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="stage">
+    <!-- NEON HAPPY VALENTINE -->
+    <div class="neon-title">
+      <h1 class="neon-text">Happy Valentine</h1>
+    </div>
+    
+    <div class="envelope" id="envelope" role="region" aria-label="Love letter envelope">
+      <div class="flap" id="flap"></div>
+      <div class="body">
+        <div class="message-preview">
+          <h2>Open me</h2>
+          <p>There's a small love letter inside. Cut the ribbon to open.</p>
+        </div>
+        <div class="letter" id="letter" role="button" tabindex="0" aria-label="Click to read full letter">
+          <div class="letter-content">
+            <h1>To My Love ❤️</h1>
+            <p class="letter-preview">
+              Dear you,<br><br>
+              Click to read more...
+            </p>
+            <div class="signature">— Yours Truly</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ribbon" id="ribbon" aria-hidden="true">
+        <div class="ribbon-band left" id="ribbon-left"></div>
+        <div class="ribbon-band right" id="ribbon-right"></div>
+        <div class="bow" id="bow">
+          <div class="loop left"></div>
+          <div class="loop right"></div>
+          <div class="knot"></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="scissor-cursor" class="scissor hidden" aria-hidden="true">✂</div>
+    <p class="hint">Click and drag across the ribbon to cut ✂</p>
+  </main>
+
+  <div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="overlay-title">
+    <div class="overlay-content">
+      <button class="close-btn" id="close-btn" aria-label="Close letter">&times;</button>
+      <h1 id="overlay-title">To My Love ❤️</h1>
+      <div class="full-text">
+        <p>Dear you,</p>
+        <p>Every day with you feels like magic. Your smile lights up my darkest moments and your presence makes the world softer.</p>
+        <p>I may not always say it, but you are my heart and my forever.</p>
+        <p>Thank you for being the reason I believe in love. You are my today and all of my tomorrows.</p>
+      </div>
+      <div class="signature-overlay">— Yours Truly 💕</div>
+      
+      <!-- CHOCOLATE SECTION -->
+      <div class="chocolate-wrapper">
+        <div class="chocolate-bar" id="chocolate-bar">
+          <div class="chocolate-piece"></div>
+          <div class="chocolate-piece"></div>
+          <div class="chocolate-piece"></div>
+          <div class="chocolate-piece"></div>
+          <div class="chocolate-piece"></div>
+          <div class="chocolate-piece"></div>
+          <div class="chocolate-piece"></div>
+          <div class="chocolate-piece"></div>
+          <div class="chocolate-piece"></div>
+          <div class="chocolate-piece"></div>
+          <div class="chocolate-piece"></div>
+          <div class="chocolate-piece"></div>
+        </div>
+        <button class="eat-chocolate-btn" id="eat-chocolate-btn">
+          🍫 Eat Chocolate
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
